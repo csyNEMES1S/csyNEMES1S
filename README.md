@@ -53,7 +53,7 @@
 <h2 align="center">🌐 Connect With Me</h2>
 <p align="center">  
   <a href="https://www.linkedin.com/in/ömer-asaf-sural"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/omerasafsrll"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://www.instagram.com/omerasafsrl"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
   <a href="https://dev.to/csynemes1s"><img src="https://img.shields.io/badge/Dev.to-111?style=for-the-badge&logo=devdotto&logoColor=white"/></a>
   <a href="mailto:nemesis.cybersec@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://discord.com/users/kabuss_"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
