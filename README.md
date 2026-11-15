@@ -27,14 +27,14 @@
   <h3 style="color: #ffffff;">ISTANBUL AYDIN UNIVERSITY | CYBER SECURITY STUDENT</h3>
 
   <p align="center">
-    <a href="[https://linkedin.com/in/ömer-asaf-sural](https://linkedin.com/in/ömer-asaf-sural)" target="_blank">
-      <img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)" />
+    <a href="https://linkedin.com/in/ömer-asaf-sural" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
     <a href="mailto:nemesis.cybersec@gmail.com">
-      <img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)" />
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
     </a>
-    <a href="[https://www.instagram.com/omerasafsrl](https://www.instagram.com/omerasafsrl)" target="_blank">
-      <img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" />
+    <a href="https://www.instagram.com/omerasafsrl" target="_blank">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
     </a>
   </p>
 
@@ -52,8 +52,8 @@
 
 <h2 align="center">🌐 Connect With Me</h2>
 <p align="center">  
-  <a href="www.linkedin.com/in/ömer-asaf-sural"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/omerasafsrll"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/ömer-asaf-sural"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.instagram.com/omerasafsrll"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
   <a href="https://dev.to/csynemes1s"><img src="https://img.shields.io/badge/Dev.to-111?style=for-the-badge&logo=devdotto&logoColor=white"/></a>
   <a href="mailto:nemesis.cybersec@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://discord.com/users/kabuss_"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
@@ -80,7 +80,7 @@
 
 <h2 align="center" style="color: #F70000;">🚀 Tech Stack</h2>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,kali,linux,bash,wireshark,vscode,pycharm,github,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,c,ts,react,rust,tauri,nodejs,kali,linux,bash,wireshark,vscode,pycharm,github,html,css&theme=dark" />
 </p>
 
 ---
@@ -112,6 +112,24 @@ Highlighted operations and tools
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>🧩 SkillLB</td>
+      <td>Claude Code, Claude Desktop ve Antigravity için tek tıkla skill kuran masaüstü mağazası (CurseForge benzeri)</td>
+      <td>Tauri 2, Rust, React, TypeScript</td>
+      <td><a href="https://github.com/csyNEMES1S/skilllb" target="_blank">View</a></td>
+    </tr>
+    <tr>
+      <td>📚 SkillLB Katalog</td>
+      <td>100+ açık lisanslı skill; günlük otomatik keşif, Türkçe çeviri ve güvenlik taraması</td>
+      <td>TypeScript, GitHub Actions</td>
+      <td><a href="https://github.com/csyNEMES1S/skilllb-katalog" target="_blank">View</a></td>
+    </tr>
+    <tr>
+      <td>🛠️ Skills</td>
+      <td>Kendi yazdığım Claude Code / Antigravity skill'leri</td>
+      <td>Markdown, Agent Skills</td>
+      <td><a href="https://github.com/csyNEMES1S/skills" target="_blank">View</a></td>
+    </tr>
     <tr>
       <td>🚀 Local Network Scanner</td>
       <td>Ağ üzerindeki zafiyetleri ve cihazları tespit eden güvenlik aracı</td>
