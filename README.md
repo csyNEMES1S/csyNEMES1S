@@ -113,6 +113,12 @@ Highlighted operations and tools
   </thead>
   <tbody>
     <tr>
+      <td>🎓 Hackatomy</td>
+      <td>Tarayıcıda çalışan Türkçe siber güvenlik eğitim platformu (kurucusu ve geliştiricisiyim)</td>
+      <td>Cloudflare Workers, Supabase, JavaScript, WebAssembly</td>
+      <td><a href="https://hackatomy.com" target="_blank">View</a></td>
+    </tr>
+    <tr>
       <td>🧩 SkillLB</td>
       <td>Claude Code, Claude Desktop ve Antigravity için tek tıkla skill kuran masaüstü mağazası (CurseForge benzeri)</td>
       <td>Tauri 2, Rust, React, TypeScript</td>
@@ -132,9 +138,15 @@ Highlighted operations and tools
     </tr>
     <tr>
       <td>🚀 Local Network Scanner</td>
-      <td>Ağ üzerindeki zafiyetleri ve cihazları tespit eden güvenlik aracı</td>
-      <td>Python, Nmap, Scapy</td>
+      <td>Açık portları tarayıp riskli olanları işaretleyen ve HTML rapor çıkaran araç</td>
+      <td>Python, Nmap</td>
       <td><a href="https://github.com/csyNEMES1S/Local-Network-Scanner" target="_blank">View</a></td>
+    </tr>
+    <tr>
+      <td>🧰 ARGUS CyberToolkit</td>
+      <td>Parola kasası, port tarama ve WHOIS araçlarını toplayan masaüstü uygulaması</td>
+      <td>Python, CustomTkinter, SQLite, Nmap</td>
+      <td><a href="https://github.com/csyNEMES1S/ARGUS-CyberToolkit" target="_blank">View</a></td>
     </tr>
   </tbody>
 </table>
